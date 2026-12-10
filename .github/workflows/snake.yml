@@ -18,13 +18,12 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - name: Generate contribution snake
-        uses: Platane/snk/svg-only@v3
+      - name: Generate animated contribution snake GIF
+        uses: Platane/snk@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+            dist/github-contribution-grid-snake.gif?color_snake=%2300e5ff&color_dots=%230d1117,%231f6feb,%2300b4d8,%2322d3ee,%23a78bfa&color_background=%230d1117
 
       - name: Publish generated animation
         uses: crazy-max/ghaction-github-pages@v4
