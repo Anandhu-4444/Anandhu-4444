@@ -28,15 +28,12 @@ I’m a **third-year Computer Science and Engineering student** exploring progra
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![DBMS](https://img.shields.io/badge/DBMS-learning-7B2FF7?style=flat-square)
 
-## 🚀 Project ideas on my build list
+## 🚀 Featured projects
 
-*Planned projects — I’ll replace these with links as I build them.*
-
-| Project | What it could do | Stack |
+| Project | Overview | Tech stack |
 |---|---|---|
-| **Algorithm Arcade** | Animate sorting and searching so the logic is easier to see. | C++, JavaScript, HTML/CSS |
-| **Campus Companion** | Keep a timetable, assignment list, and study checklist in one place. | JavaScript, HTML/CSS |
-| **Library Ledger** | Track books, members, and checkouts with a small database-backed app. | Java, DBMS |
+| [**Vizora AI**](https://github.com/Anandhu-4444/vizora-ai) | AI-powered analytics platform for exploring datasets, building interactive charts, and generating insights. | Python, Streamlit, Pandas, NumPy, Plotly |
+| [**Project KRISHNA: Agent 7**](https://github.com/Project-KRISHNA/KRISHNA-CORE) | Multi-agent aviation intelligence platform designed to process telemetry, forecast intent, and provide pilot-facing recommendations. | FastAPI, multi-agent architecture, reinforcement learning |
 
 ## 🔥 GitHub streak
 
@@ -53,4 +50,5 @@ I’m a **third-year Computer Science and Engineering student** exploring progra
 [![Typing footer](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&pause=700&color=BB9AF7&center=true&vCenter=true&width=550&lines=Thanks+for+scrolling;Keep+building.+Keep+breaking.+Keep+learning.)](https://git.io/typing-svg)
 
 </div>
+
 
