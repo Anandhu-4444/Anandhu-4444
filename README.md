@@ -1,6 +1,6 @@
 <div align="center">
 
-# ⚡ Anandhu Sunilkumar ⚡
+# 🦇 Anandhu Sunilkumar 
 
 ### B.Tech • 3rd-year Computer Science student
 
@@ -38,20 +38,9 @@ I’m a **third-year Computer Science and Engineering student** exploring progra
 | **Campus Companion** | Keep a timetable, assignment list, and study checklist in one place. | JavaScript, HTML/CSS |
 | **Library Ledger** | Track books, members, and checkouts with a small database-backed app. | Java, DBMS |
 
-## 📡 Live GitHub stats
-
-<div align="center">
-
-[![Anandhu's GitHub stats](https://github-readme-stats.vercel.app/api?username=Anandhu-4444&show_icons=true&hide_title=true&hide_border=true&theme=tokyonight&rank_icon=github)](https://github.com/Anandhu-4444)
-
-[![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Anandhu-4444&layout=compact&hide_border=true&theme=tokyonight)](https://github.com/Anandhu-4444)
+## 🔥 GitHub streak
 
 [![GitHub streak](https://streak-stats.demolab.com?user=Anandhu-4444&theme=tokyonight&hide_border=true)](https://github.com/Anandhu-4444)
-
-[![GitHub activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Anandhu-4444&bg_color=1a1b27&color=c0caf5&line=00e5ff&point=bb9af7&area=true&hide_border=true)](https://github.com/Anandhu-4444)
-
-</div>
-
 ## 🐍 Contribution animation
 
 <picture>
@@ -64,3 +53,4 @@ I’m a **third-year Computer Science and Engineering student** exploring progra
 [![Typing footer](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&pause=700&color=BB9AF7&center=true&vCenter=true&width=550&lines=Thanks+for+scrolling;Keep+building.+Keep+breaking.+Keep+learning.)](https://git.io/typing-svg)
 
 </div>
+
